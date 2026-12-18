@@ -48,13 +48,13 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'شركة أجواء للنظافة والتعقيم الشامل بالرياض | اتصل: 01010742430',
     description: 'شركة أجواء للنظافة والتعقيم بالرياض. خدمات تنظيف منازل، فلل، شركات ومكافحة حشرات بأحدث التقنيات وأفضل الأسعار. اتصل: 01010742430',
-    url: 'https://cleanajwa.com',
+    url: 'https://www.nazafariyadh.com',
     siteName: 'شركة أجواء',
     locale: 'ar_SA',
     type: 'website',
     images: [
       {
-        url: 'https://cleanajwa.com/logo.png',
+        url: 'https://www.nazafariyadh.com/logo.png',
         width: 512,
         height: 512,
         alt: 'شركة أجواء للتنظيف بالرياض - 01010742430',
@@ -65,12 +65,12 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'شركة أجواء للنظافة والتعقيم الشامل بالرياض | اتصل: 01010742430',
     description: 'شركة أجواء للنظافة والتعقيم بالرياض. خدمات تنظيف منازل، فلل، شركات ومكافحة حشرات بأحدث التقنيات وأفضل الأسعار. اتصل: 01010742430',
-    images: ['https://cleanajwa.com/logo.png'],
+    images: ['https://www.nazafariyadh.com/logo.png'],
   },
   alternates: {
-    canonical: 'https://cleanajwa.com',
+    canonical: 'https://www.nazafariyadh.com',
     languages: {
-      'ar': 'https://cleanajwa.com',
+      'ar': 'https://www.nazafariyadh.com',
     },
   },
 };

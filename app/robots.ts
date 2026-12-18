@@ -6,6 +6,6 @@ export default function robots(): MetadataRoute.Robots {
       userAgent: '*',
       allow: '/',
     },
-    sitemap: 'https://cleanajwa.com/sitemap.xml',
+    sitemap: 'https://www.nazafariyadh.com/sitemap.xml',
   };
 }
