@@ -19,21 +19,21 @@ export const metadata: Metadata = {
     'تنظيف مكيفات 79 ريال'
   ],
   alternates: {
-    canonical: 'https://cleanajwa.com/landingpage',
+    canonical: 'https://www.nazafariyadh.com/landingpage',
     languages: {
-      ar: 'https://cleanajwa.com/landingpage',
+      ar: 'https://www.nazafariyadh.com/landingpage',
     },
   },
   openGraph: {
     title: 'عروض تنظيف شقق وفلل بالرياض تبدأ من 299 ريال | اتصل 01010742430 | شركة أجواء',
     description: 'تنظيف شقق بـ 299 ر.س، دور بـ 350 ر.س، وفلل بـ 750 ر.س مع ضمان الجودة الفندقية والمعاينة قبل الدفع. للحجز المباشر: 01010742430',
-    url: 'https://cleanajwa.com/landingpage',
+    url: 'https://www.nazafariyadh.com/landingpage',
     siteName: 'شركة أجواء للنظافة والتعقيم',
     locale: 'ar_SA',
     type: 'website',
     images: [
       {
-        url: 'https://cleanajwa.com/logo.png',
+        url: 'https://www.nazafariyadh.com/logo.png',
         width: 512,
         height: 512,
         alt: 'عروض تنظيف المنازل بالرياض - اتصل 01010742430 - شركة أجواء',
@@ -44,7 +44,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'عروض تنظيف شقق وفلل بالرياض تبدأ من 299 ريال | اتصل 01010742430 | شركة أجواء',
     description: 'خدمة احترافية بأحدث المعدات الألمانية وضمان فندقي 100%. للحجز والاستفسار المباشر: 01010742430.',
-    images: ['https://cleanajwa.com/logo.png'],
+    images: ['https://www.nazafariyadh.com/logo.png'],
   },
 };
 
@@ -54,11 +54,11 @@ export default function LandingPage() {
     '@graph': [
       {
         '@type': 'LocalBusiness',
-        '@id': 'https://cleanajwa.com/#organization',
+        '@id': 'https://www.nazafariyadh.com/#organization',
         name: 'شركة أجواء للنظافة والتعقيم الشامل',
-        url: 'https://cleanajwa.com',
-        logo: 'https://cleanajwa.com/logo.png',
-        image: 'https://cleanajwa.com/logo.png',
+        url: 'https://www.nazafariyadh.com',
+        logo: 'https://www.nazafariyadh.com/logo.png',
+        image: 'https://www.nazafariyadh.com/logo.png',
         telephone: '+201010742430',
         priceRange: '299 - 750 SAR',
         address: {

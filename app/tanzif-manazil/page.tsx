@@ -9,12 +9,12 @@ export const metadata: Metadata = {
   description: 'خدمة تنظيف المنازل والفلل الشاملة في الرياض من شركة أجواء. تنظيف عميق، تعقيم، جلي رخام بأحدث المعدات. اتصل الآن: 01010742430',
   keywords: 'تنظيف منازل بالرياض, تنظيف فلل بالرياض, شركة تنظيف منازل الرياض, جلي رخام الرياض, تنظيف شقق بالرياض, غسيل كنب ومجالس, تنظيف واجهات منازل, رقم شركة تنظيف 01010742430, 01010742430',
   alternates: {
-    canonical: 'https://cleanajwa.com/tanzif-manazil',
+    canonical: 'https://www.nazafariyadh.com/tanzif-manazil',
   },
   openGraph: {
     title: 'تنظيف المنازل والفلل بالرياض | اتصل: 01010742430 | شركة أجواء',
     description: 'خدمة تنظيف المنازل والفلل الشاملة في الرياض من شركة أجواء. تنظيف عميق، تعقيم، جلي رخام بأحدث المعدات. اتصل الآن: 01010742430',
-    url: 'https://cleanajwa.com/tanzif-manazil',
+    url: 'https://www.nazafariyadh.com/tanzif-manazil',
     siteName: 'شركة أجواء',
     locale: 'ar_SA',
     type: 'website',

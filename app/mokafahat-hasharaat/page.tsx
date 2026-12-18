@@ -9,12 +9,12 @@ export const metadata: Metadata = {
   description: 'مكافحة حشرات احترافية بالرياض من شركة أجواء. إبادة نهائية للحشرات الزاحفة والطائرة والقوارض بمبيدات آمنة ومصرحة. اتصل الآن: 01010742430',
   keywords: 'مكافحة حشرات الرياض, رش مبيدات بالرياض, شركة مكافحة حشرات, إبادة حشرات, مكافحة النمل الأبيض, مكافحة صراصير بالرياض, مكافحة بق الفراش, رش دفان, رقم مكافحة حشرات 01010742430, 01010742430',
   alternates: {
-    canonical: 'https://cleanajwa.com/mokafahat-hasharaat',
+    canonical: 'https://www.nazafariyadh.com/mokafahat-hasharaat',
   },
   openGraph: {
     title: 'مكافحة الحشرات والقوارض بالرياض | اتصل: 01010742430 | شركة أجواء',
     description: 'مكافحة حشرات احترافية بالرياض من شركة أجواء. إبادة نهائية للحشرات الزاحفة والطائرة والقوارض بمبيدات آمنة. اتصل: 01010742430',
-    url: 'https://cleanajwa.com/mokafahat-hasharaat',
+    url: 'https://www.nazafariyadh.com/mokafahat-hasharaat',
     siteName: 'شركة أجواء',
     locale: 'ar_SA',
     type: 'website',

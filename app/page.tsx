@@ -10,12 +10,12 @@ export const metadata: Metadata = {
   description: 'شركة أجواء للنظافة والتعقيم بالرياض. خدمات تنظيف منازل، فلل، شركات ومكافحة حشرات بأحدث التقنيات وأفضل الأسعار. اتصل بنا الآن: 01010742430',
   keywords: 'شركة تنظيف بالرياض, تنظيف منازل الرياض, تنظيف فلل الرياض, شركة تنظيف, مكافحة حشرات الرياض, تعقيم شركات, جلي رخام, تنظيف كنب, غسيل سجاد بالرياض, شركة تعقيم منازل, رقم شركة تنظيف 01010742430, 01010742430',
   alternates: {
-    canonical: 'https://cleanajwa.com',
+    canonical: 'https://www.nazafariyadh.com',
   },
   openGraph: {
     title: 'شركة أجواء للنظافة والتعقيم الشامل بالرياض | 01010742430',
     description: 'شركة أجواء للنظافة والتعقيم بالرياض. خدمات تنظيف منازل، فلل، شركات ومكافحة حشرات بأحدث التقنيات وأفضل الأسعار. اتصل: 01010742430',
-    url: 'https://cleanajwa.com',
+    url: 'https://www.nazafariyadh.com',
     siteName: 'شركة أجواء',
     locale: 'ar_SA',
     type: 'website',
@@ -41,11 +41,11 @@ export default function HomePage() {
     {
       '@context': 'https://schema.org',
       '@type': 'LocalBusiness',
-      '@id': 'https://cleanajwa.com/#organization',
+      '@id': 'https://www.nazafariyadh.com/#organization',
       name: 'شركة أجواء للنظافة والتعقيم الشامل',
-      image: 'https://cleanajwa.com/logo.png',
-      logo: 'https://cleanajwa.com/logo.png',
-      url: 'https://cleanajwa.com',
+      image: 'https://www.nazafariyadh.com/logo.png',
+      logo: 'https://www.nazafariyadh.com/logo.png',
+      url: 'https://www.nazafariyadh.com',
       telephone: '+201010742430',
       address: {
         '@type': 'PostalAddress',
@@ -65,10 +65,10 @@ export default function HomePage() {
       '@type': 'Service',
       name: 'تنظيف المنازل والفلل',
       description: 'خدمة تنظيف المنازل والفلل الشاملة في الرياض من شركة أجواء. تنظيف عميق، تعقيم، جلي رخام بأحدث المعدات.',
-      url: 'https://cleanajwa.com/tanzif-manazil',
+      url: 'https://www.nazafariyadh.com/tanzif-manazil',
       provider: {
         '@type': 'LocalBusiness',
-        '@id': 'https://cleanajwa.com/#organization',
+        '@id': 'https://www.nazafariyadh.com/#organization',
         name: 'شركة أجواء للنظافة والتعقيم الشامل'
       }
     },
@@ -77,10 +77,10 @@ export default function HomePage() {
       '@type': 'Service',
       name: 'تنظيف الشركات والمكاتب',
       description: 'خدمة تنظيف الشركات والمكاتب الاحترافية بالرياض من شركة أجواء. تعقيم وتنظيف يومي وأسبوعي.',
-      url: 'https://cleanajwa.com/tanzif-sharikaat',
+      url: 'https://www.nazafariyadh.com/tanzif-sharikaat',
       provider: {
         '@type': 'LocalBusiness',
-        '@id': 'https://cleanajwa.com/#organization',
+        '@id': 'https://www.nazafariyadh.com/#organization',
         name: 'شركة أجواء للنظافة والتعقيم الشامل'
       }
     },
@@ -89,10 +89,10 @@ export default function HomePage() {
       '@type': 'Service',
       name: 'مكافحة الحشرات والقوارض',
       description: 'مكافحة حشرات احترافية بالرياض من شركة أجواء. إبادة نهائية للحشرات الزاحفة والطائرة والقوارض بمبيدات آمنة.',
-      url: 'https://cleanajwa.com/mokafahat-hasharaat',
+      url: 'https://www.nazafariyadh.com/mokafahat-hasharaat',
       provider: {
         '@type': 'LocalBusiness',
-        '@id': 'https://cleanajwa.com/#organization',
+        '@id': 'https://www.nazafariyadh.com/#organization',
         name: 'شركة أجواء للنظافة والتعقيم الشامل'
       }
     }

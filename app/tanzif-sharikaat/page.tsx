@@ -9,12 +9,12 @@ export const metadata: Metadata = {
   description: 'خدمة تنظيف الشركات والمكاتب الاحترافية بالرياض من شركة أجواء. تعقيم وتنظيف يومي وأسبوعي. اتصل بنا: 01010742430',
   keywords: 'تنظيف شركات الرياض, تنظيف مكاتب بالرياض, شركة تنظيف مؤسسات, تعقيم مكاتب, تنظيف مستودعات, تنظيف معارض بالرياض, عقود تنظيف شركات, رقم شركة تنظيف 01010742430, 01010742430',
   alternates: {
-    canonical: 'https://cleanajwa.com/tanzif-sharikaat',
+    canonical: 'https://www.nazafariyadh.com/tanzif-sharikaat',
   },
   openGraph: {
     title: 'تنظيف الشركات والمكاتب بالرياض | اتصل: 01010742430 | شركة أجواء',
     description: 'خدمة تنظيف الشركات والمكاتب الاحترافية بالرياض من شركة أجواء. تعقيم وتنظيف يومي وأسبوعي. اتصل: 01010742430',
-    url: 'https://cleanajwa.com/tanzif-sharikaat',
+    url: 'https://www.nazafariyadh.com/tanzif-sharikaat',
     siteName: 'شركة أجواء',
     locale: 'ar_SA',
     type: 'website',
