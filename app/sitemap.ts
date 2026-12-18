@@ -5,6 +5,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const lastModified = new Date();
 
   return [
+    { url: 'https://www.nazafariyadh.com/cleaning-cost-riyadh' },
     {
       url: `${baseUrl}/`,
       lastModified,

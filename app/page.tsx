@@ -282,6 +282,7 @@ export default function HomePage() {
           </p>
         </div>
       </section>
-    </main>
+    <aside dir="rtl" className="mx-auto max-w-4xl px-5 py-10 text-center"><a className="text-lg font-bold underline underline-offset-4" href="/cleaning-cost-riyadh">تكلفة تنظيف شقة في الرياض وكيف تقارن عروض التنظيف</a></aside>
+      </main>
   );
 }
